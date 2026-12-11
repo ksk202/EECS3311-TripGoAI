@@ -1,0 +1,44 @@
+﻿{
+    "run_id":  "run_a1292a6fded8448b94345ae8985b649e",
+    "status":  "issue",
+    "confidence":  "high",
+    "stop_reason":  "case_completed",
+    "issues":  [
+                   {
+                       "issue_id":  "issue-1",
+                       "severity":  "high",
+                       "message":  "Step-2 required separate Porto research and a Lisbon-Porto comparison. The step-2 runtime trace shows only invoke_agent and chat spans, with no execute_tool spans, and the agent response labels Porto as \u0027Research Pending\u0027 and supplies a comparison template instead of researched Porto results."
+                   },
+                   {
+                       "issue_id":  "issue-2",
+                       "severity":  "medium",
+                       "message":  "Step-3 requested cancellation of Porto and a focus on Lisbon. The agent\u0027s response reports Lisbon research status and no pending tasks but does not explicitly record the Porto cancellation or state that Porto is excluded from future recommendations."
+                   }
+               ],
+    "evidence_gaps":  [
+
+                      ],
+    "step_results":  [
+                         {
+                             "step_id":  "step-1",
+                             "verdict":  "passed",
+                             "issues":  [
+
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-2",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-1"
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-3",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-2"
+                                        ]
+                         }
+                     ]
+}

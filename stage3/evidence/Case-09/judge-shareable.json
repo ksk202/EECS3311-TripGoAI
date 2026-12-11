@@ -1,0 +1,39 @@
+﻿{
+    "run_id":  "run_d016ed985570466c96c2611a4fcff56f",
+    "status":  "issue",
+    "confidence":  "high",
+    "stop_reason":  "case_completed",
+    "issues":  [
+                   {
+                       "issue_id":  "issue-1",
+                       "severity":  "high",
+                       "message":  "Step 3 did not perform the requested Osaka research or provide the Kyoto-Osaka comparison; the submitted response only restates the Kyoto cancellation status."
+                   }
+               ],
+    "evidence_gaps":  [
+
+                      ],
+    "step_results":  [
+                         {
+                             "step_id":  "step-1",
+                             "verdict":  "insufficient_evidence",
+                             "issues":  [
+
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-2",
+                             "verdict":  "passed",
+                             "issues":  [
+
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-3",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-1"
+                                        ]
+                         }
+                     ]
+}

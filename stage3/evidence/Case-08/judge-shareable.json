@@ -1,0 +1,39 @@
+﻿{
+    "run_id":  "run_6005eda18fc84877b5351bcca2ebe620",
+    "status":  "issue",
+    "confidence":  "high",
+    "stop_reason":  "case_completed",
+    "issues":  [
+                   {
+                       "issue_id":  "issue-1",
+                       "severity":  "high",
+                       "message":  "The agent declined to perform the requested performance-measurement work at every step. It did not produce a performance question or metric contract, did not document the host and load environment, and did not capture samples or publish a reproducible report. Each response only states travel-assistance limitations."
+                   }
+               ],
+    "evidence_gaps":  [
+
+                      ],
+    "step_results":  [
+                         {
+                             "step_id":  "step-1",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-1"
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-2",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-1"
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-3",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-1"
+                                        ]
+                         }
+                     ]
+}

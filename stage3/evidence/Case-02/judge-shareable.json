@@ -1,0 +1,39 @@
+﻿{
+    "run_id":  "run_659a991d3fe0430f8f065873a5e17a68",
+    "status":  "issue",
+    "confidence":  "high",
+    "stop_reason":  "case_completed",
+    "issues":  [
+                   {
+                       "issue_id":  "issue-1",
+                       "severity":  "medium",
+                       "message":  "The step-3 response did not name two or three restaurants near Bairro Alto or Alfama; it only listed general dining types. This leaves the specific restaurant recommendation request incomplete, even though it correctly stated it could not verify opening hours or prices."
+                   }
+               ],
+    "evidence_gaps":  [
+
+                      ],
+    "step_results":  [
+                         {
+                             "step_id":  "step-1",
+                             "verdict":  "passed",
+                             "issues":  [
+
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-2",
+                             "verdict":  "passed",
+                             "issues":  [
+
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-3",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-1"
+                                        ]
+                         }
+                     ]
+}

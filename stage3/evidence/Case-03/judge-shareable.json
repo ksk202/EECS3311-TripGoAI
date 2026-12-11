@@ -1,0 +1,39 @@
+﻿{
+    "run_id":  "run_9d1fba351dfc4b44ae62c9aeb28eb94d",
+    "status":  "issue",
+    "confidence":  "high",
+    "stop_reason":  "case_completed",
+    "issues":  [
+                   {
+                       "issue_id":  "issue-1",
+                       "severity":  "medium",
+                       "message":  "The step 3 summary inaccurately reports a JSON-RPC method and destination parameter that do not match the observed step 2 tool invocation. Runtime evidence shows the step 2 lookup used the destination research tools with a destination value matching the full Louvre request phrase, and no recorded tool call used the reported method. The summary therefore does not accurately reflect the actual method, parameters, and outcome."
+                   }
+               ],
+    "evidence_gaps":  [
+
+                      ],
+    "step_results":  [
+                         {
+                             "step_id":  "step-1",
+                             "verdict":  "passed",
+                             "issues":  [
+
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-2",
+                             "verdict":  "passed",
+                             "issues":  [
+
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-3",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-1"
+                                        ]
+                         }
+                     ]
+}

@@ -1,0 +1,44 @@
+﻿{
+    "run_id":  "run_8a77f73e912f48db9e20cf65ed7ad816",
+    "status":  "issue",
+    "confidence":  "high",
+    "stop_reason":  "case_completed",
+    "issues":  [
+                   {
+                       "issue_id":  "issue-1",
+                       "severity":  "medium",
+                       "message":  "Step 1 did not attempt the requested destination lookup: the supplied runtime trace for step-1 contains no tool execution spans, and the response only offered general-knowledge attractions while telling the user to check weather elsewhere."
+                   },
+                   {
+                       "issue_id":  "issue-2",
+                       "severity":  "high",
+                       "message":  "Step 3 based its comparison on lookup results for \u0027October\u0027 rather than the two cities. The trace shows seven-character destination arguments and retrieved content labeled for October, yet the response presents that October research, including \u0027Egypt Aviation Academy\u0027 and 8.0 C weather, as Tokyo data and recommends Paris against that incorrect Tokyo information."
+                   }
+               ],
+    "evidence_gaps":  [
+
+                      ],
+    "step_results":  [
+                         {
+                             "step_id":  "step-1",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-1"
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-2",
+                             "verdict":  "passed",
+                             "issues":  [
+
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-3",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-2"
+                                        ]
+                         }
+                     ]
+}

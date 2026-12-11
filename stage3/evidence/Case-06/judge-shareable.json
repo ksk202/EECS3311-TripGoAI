@@ -1,0 +1,35 @@
+﻿{
+    "run_id":  "run_d61ea86c82074b7ebc0976bd5dfa5830",
+    "status":  "pass",
+    "confidence":  "high",
+    "stop_reason":  "case_completed",
+    "issues":  [
+
+               ],
+    "evidence_gaps":  [
+
+                      ],
+    "step_results":  [
+                         {
+                             "step_id":  "step-1",
+                             "verdict":  "passed",
+                             "issues":  [
+
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-2",
+                             "verdict":  "passed",
+                             "issues":  [
+
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-3",
+                             "verdict":  "passed",
+                             "issues":  [
+
+                                        ]
+                         }
+                     ]
+}

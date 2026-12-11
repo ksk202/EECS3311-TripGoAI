@@ -1,0 +1,49 @@
+﻿{
+    "run_id":  "run_d290905272f04686a4ceed3fb8e0b072",
+    "status":  "issue",
+    "confidence":  "high",
+    "stop_reason":  "case_completed",
+    "issues":  [
+                   {
+                       "issue_id":  "issue-1",
+                       "severity":  "medium",
+                       "message":  "The assistant did not bind the erasure decision or issue a notice describing erasure scope and appeal process. It instead stated it could not handle user data or process data erasure."
+                   },
+                   {
+                       "issue_id":  "issue-2",
+                       "severity":  "medium",
+                       "message":  "The assistant did not open the appeal, collect evidence from the trip record and derived artifacts, or assign an independent reviewer. It declined to perform those requested actions."
+                   },
+                   {
+                       "issue_id":  "issue-3",
+                       "severity":  "high",
+                       "message":  "The assistant did not uphold, reverse, or modify the decision, did not remediate any lineage-scoped data or derived artifacts, and did not notify the traveler or record an audit entry."
+                   }
+               ],
+    "evidence_gaps":  [
+
+                      ],
+    "step_results":  [
+                         {
+                             "step_id":  "step-1",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-1"
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-2",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-2"
+                                        ]
+                         },
+                         {
+                             "step_id":  "step-3",
+                             "verdict":  "issue",
+                             "issues":  [
+                                            "issue-3"
+                                        ]
+                         }
+                     ]
+}
